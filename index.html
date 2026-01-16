@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CivicSnap</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="home">
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="logo">CivicSnap</div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#report">Report Issue</a>
+      <a href="admin.html">Admin</a>
+    </div>
+  </nav>
+
+<!-- HERO IMAGE -->
+<section class="hero">
+  <img src="./hero_v3.jpeg" alt="CivicSnap Hero">
+</section>
+
+<!-- FORM SECTION (BELOW IMAGE) -->
+<section class="report-section">
+  <div class="report-card">
+    <h2>Report a Civic Issue</h2>
+
+    <label>Issue Type</label>
+    <select id="issueType">
+      <option>Pothole</option>
+      <option>Garbage</option>
+      <option>Streetlight</option>
+    </select>
+
+    <label>Description</label>
+    <textarea id="description"></textarea>
+
+<form id="reportForm">
+  <button type="submit">Submit Report</button>
+</form>
+
+<script type="module" src="./script.js"></script>
+
+
+
+    <p>📍 Location captured automatically</p>
+  </div>
+</section>
+
+
+  <footer>
+    © 2026 CivicSnap • TechSprint GDG On Campus MUJ Submission by Arihant Jain
+  </footer>
+
+</body>
+</html>

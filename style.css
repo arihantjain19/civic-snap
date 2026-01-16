@@ -1,0 +1,204 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+/* NAVBAR */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 64px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+  z-index: 1000;
+}
+
+
+
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1976d2;
+}
+
+.nav-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+}
+
+/* HERO */
+.hero {
+  width: 100%;
+}
+
+.hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+
+/* REPORT FORM */
+.form-container {
+  position: absolute;
+}
+
+.report-section {
+  padding: 60px 20px;
+  background: #f7f9fc;
+  display: flex;
+  justify-content: center;
+}
+
+.report-card {
+  background: white;
+  padding: 30px;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+
+.report-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+select, textarea {
+  width: 100%;
+  margin-top: 6px;
+  margin-bottom: 14px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  height: 90px;
+  resize: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #125aa0;
+}
+
+.note {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 10px;
+  color: gray;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 12px;
+  color: #777;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-visual img {
+    width: 250px;
+    margin-top: 30px;
+  }
+}
+/* ===== HERO IMAGE ===== */
+/* FULL HERO IMAGE – NO CROPPING */
+.hero-image {
+  width: 100vw;        /* FULL viewport width */
+  height: 100vh;       /* FULL viewport height */
+  overflow: hidden;
+}
+
+.hero-image img {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;   /* Apple-style full bleed */
+  display: block;
+}
+
+
+
+
+/* ===== SCROLL SECTIONS ===== */
+.scroll-section {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  text-align: center;
+  padding: 40px;
+}
+
+.scroll-section h2 {
+  font-size: 48px;
+  color: red;
+}
+
+.big-text {
+  font-size: 28px;
+  max-width: 700px;
+  line-height: 1.4;
+}
+
+/* ===== REVEAL ANIMATION ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 1s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+.report-section {
+  padding: 60px 20px;
+  background: #ffffff;
+  max-width: 900px;
+  margin: auto;
+}
+.container {
+  max-width: none !important;
+  width: 100%;
+  padding: 0;
+}

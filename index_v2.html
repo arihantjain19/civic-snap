@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CivicSnap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">🏙️ CivicSnap</div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Report Issue</a>
+      <a href="admin.html">Admin</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Report Civic Issues.<br><span>Make Cities Better.</span></h1>
+      <p>
+        CivicSnap empowers citizens to report potholes, garbage,
+        streetlight failures and more — directly to authorities.
+      </p>
+      <a href="#report" class="cta">Report an Issue</a>
+    </div>
+
+    <div class="hero-visual">
+      <img src="https://illustrations.popsy.co/blue/city.svg" alt="city">
+    </div>
+  </section>
+
+  <!-- REPORT FORM -->
+  <section id="report" class="report-section">
+    <div class="report-card">
+      <h2>📍 Report a Civic Issue</h2>
+
+      <label>Issue Type</label>
+      <select id="type">
+        <option>Pothole</option>
+        <option>Garbage</option>
+        <option>Streetlight</option>
+        <option>Water Leakage</option>
+      </select>
+
+      <label>Description</label>
+      <textarea id="desc" placeholder="Describe the issue briefly..."></textarea>
+
+      <button onclick="submitReport()">Submit Report</button>
+
+      <p class="note">Location will be captured automatically</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 CivicSnap • Smart City Hackathon Project
+  </footer>
+</body>
+
+
+</html>
