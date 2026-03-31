@@ -46,7 +46,7 @@ civic-snap/
 
 1. Clone the repository:
    ```
-   git clone https://github.com/your-username/civic-snap.git
+   git clone https://github.com/arihantjain19/civic-snap.git
    ```
 
 2. Open the project folder:
